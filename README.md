@@ -20,6 +20,7 @@ I built a fictional EcoTech domain in a Windows Server 2025 VirtualBox lab to pr
 ## Evidence and findings
 - [Finding 01: Former employee account](finding-01.md)
 - [Finding 02: Finance folder access](finding-02.md)
+- [Risk register](risk-register.md)
 - Screenshots are in the `evidence` folder.
 
 ## Scope
